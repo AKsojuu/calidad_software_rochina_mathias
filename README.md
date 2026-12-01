@@ -10,7 +10,7 @@ La calidad de software busca asegurar que un sistema sea confiable, mantenible, 
 ## Conceptos básicos
 
 ### Calidad de software
-
+            
 La calidad de software se refiere a qué tan bien un producto cumple con sus requisitos, funciona correctamente y puede ser modificado con seguridad.
 
 Algunos atributos importantes son:
