@@ -5,4 +5,3 @@ test('calcularEdad',()=>{
         calcularEdad(1995,2026);
     expect(resultado).toBe(31);
 });
-
